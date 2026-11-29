@@ -165,3 +165,4 @@ Base URL: `http://localhost:5001/api`
 ## Postman Collection
 
 Import `postman/ParkEasy.postman_collection.json` and `postman/ParkEasy.postman_environment.json` into Postman. Login requests include test scripts that automatically populate `accessToken`, `refreshToken`, `lotId`, `slotId`, and `reservationId`.
+# Web-Dev-III-Capstone-Project
